@@ -14,31 +14,31 @@
 | Claude.ai | ✅ | ❌ | Native support, fully tested. Firefox: CORS restrictions, no offscreen support | 1.8 |
 | ChatGPT | ✅ | ❌ | Firefox: CORS restrictions, no offscreen support | 1.9.0 |
 | Character.AI | ✅ | 🔄 | | 1.9.1 |
-| Perplexity | ✅ | 🔄 | Lexical RTE | |
+| Perplexity | ✅ | 🔄 | Lexical RTE | 1.9.1 |
 | Gemini | ✅ | 🔄 | | 1.9.0 |
 | Venice | ✅ | 🔄 | | 1.9.1 |
 | Mistral | ✅ | 🔄 | | 1.9.0 |
 
 ## Social Media
 
-| Website | Chrome/Edge | Firefox | Notes |
-|---------|-------------|---------|-------|
-| Twitter/X | ✅ | ❌ | Chrome: Works with offscreen document. Firefox: Limitations |
-| LinkedIn | 🔄 | 🔄 | |
-| Facebook | ✅ | 🔄 | |
-| Instagram | ✅ | 🔄 | |
-| WhatsApp Web | ✅ | 🔄 | |
-| Threads | ✅ | 🔄 | |
-| Reddit | 🔄 | 🔄 | |
+| Website | Chrome/Edge | Firefox | Notes | Since Version |
+|---------|-------------|---------|-------|---------------|
+| Twitter/X | ✅ | ❌ | Chrome: Works with offscreen document. Firefox: Limitations | 1.9.0 |
+| LinkedIn | 🔄 | 🔄 | | |
+| Facebook | ✅ | 🔄 | | 1.9.1 |
+| Instagram | ✅ | 🔄 | | 1.9.1 |
+| WhatsApp Web | ✅ | 🔄 | | 1.9.1 |
+| Threads | ✅ | 🔄 | | 1.9.1 |
+| Reddit | 🔄 | 🔄 | | |
 
 ## Email & Communication
 
-| Website | Chrome/Edge | Firefox | Notes |
-|---------|-------------|---------|-------|
-| Gmail | ✅ | ✅ | Complex rich text editor |
-| Outlook | 🔄 | 🔄 | |
-| Discord | 🔄 | 🔄 | |
-| Slack | ✅ | 🔄 | |
+| Website | Chrome/Edge | Firefox | Notes | Since Version |
+|---------|-------------|---------|-------|---------------|
+| Gmail | ✅ | ✅ | Complex rich text editor | 1.9.0 |
+| Outlook | 🔄 | 🔄 | | |
+| Discord | 🔄 | 🔄 | | |
+| Slack | ✅ | 🔄 | | 1.9.0 |
 
 ## Productivity
 
@@ -52,9 +52,9 @@
 
 ## Development
 
-| Website | Chrome/Edge | Firefox | Notes |
-|---------|-------------|---------|-------|
-| GitHub | ✅ | 🔄 | Issue creation, PR descriptions |
+| Website | Chrome/Edge | Firefox | Notes | Since Version |
+|---------|-------------|---------|-------|---------------|
+| GitHub | ✅ | 🔄 | Issue creation, PR descriptions | 1.9.0 |
 | GitLab | 🔄 | 🔄 | |
 | Stack Overflow | 🔄 | 🔄 | |
 | CodePen | 🔄 | 🔄 | |
