@@ -24,7 +24,7 @@
 | Website | Chrome/Edge | Firefox | Notes | Since Version |
 |---------|-------------|---------|-------|---------------|
 | Twitter/X | ✅ | ❌ | Chrome: Works with offscreen document. Firefox: Limitations | 1.9.0 |
-| LinkedIn | 🔄 | 🔄 | | |
+| LinkedIn | ❌ | 🔄 | | |
 | Facebook | ✅ | 🔄 | | 1.9.1 |
 | Instagram | ✅ | 🔄 | | 1.9.1 |
 | WhatsApp Web | ✅ | 🔄 | | 1.9.1 |
