@@ -14,7 +14,7 @@
 | Claude.ai | ✅ | ❌ | Native support, fully tested. Firefox: CORS restrictions, no offscreen support | 1.8 |
 | ChatGPT | ✅ | ❌ | Firefox: CORS restrictions, no offscreen support | 1.9.0 |
 | Character.AI | ✅ | 🔄 | | 1.9.1 |
-| Perplexity | ❌ | 🔄 | Speech transcribed, but text not visible | |
+| Perplexity | ✅ | 🔄 | Lexical RTE | |
 | Gemini | ✅ | 🔄 | | 1.9.0 |
 | Venice | ✅ | 🔄 | | 1.9.1 |
 | Mistral | ✅ | 🔄 | | 1.9.0 |
@@ -25,19 +25,20 @@
 |---------|-------------|---------|-------|
 | Twitter/X | ✅ | ❌ | Chrome: Works with offscreen document. Firefox: Limitations |
 | LinkedIn | 🔄 | 🔄 | |
-| Facebook | 🔄 | 🔄 | |
-| Instagram | 🔄 | 🔄 | |
+| Facebook | ✅ | 🔄 | |
+| Instagram | ✅ | 🔄 | |
+| WhatsApp Web | ✅ | 🔄 | |
+| Threads | ✅ | 🔄 | |
 | Reddit | 🔄 | 🔄 | |
 
 ## Email & Communication
 
 | Website | Chrome/Edge | Firefox | Notes |
 |---------|-------------|---------|-------|
-| Gmail | 🔄 | 🔄 | Complex rich text editor |
+| Gmail | ✅ | ✅ | Complex rich text editor |
 | Outlook | 🔄 | 🔄 | |
 | Discord | 🔄 | 🔄 | |
-| Slack | 🔄 | 🔄 | |
-| WhatsApp Web | 🔄 | 🔄 | |
+| Slack | ✅ | 🔄 | |
 
 ## Productivity
 
@@ -53,7 +54,7 @@
 
 | Website | Chrome/Edge | Firefox | Notes |
 |---------|-------------|---------|-------|
-| GitHub | 🔄 | 🔄 | Issue creation, PR descriptions |
+| GitHub | ✅ | 🔄 | Issue creation, PR descriptions |
 | GitLab | 🔄 | 🔄 | |
 | Stack Overflow | 🔄 | 🔄 | |
 | CodePen | 🔄 | 🔄 | |
