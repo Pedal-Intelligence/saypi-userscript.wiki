@@ -13,11 +13,11 @@
 | Pi.ai | ✅ | ✅ | Native support, fully tested | 1.0 |
 | Claude.ai | ✅ | ❌ | Native support, fully tested. Firefox: CORS restrictions, no offscreen support | 1.8 |
 | ChatGPT | ✅ | ❌ | Firefox: CORS restrictions, no offscreen support | 1.9.0 |
-| Character.AI | ✅ | 🔄 | | 1.9.1 |
-| Perplexity | ✅ | 🔄 | Lexical RTE | 1.9.1 |
-| Gemini | ✅ | 🔄 | | 1.9.0 |
-| Venice | ✅ | 🔄 | | 1.9.1 |
-| Mistral | ✅ | 🔄 | | 1.9.0 |
+| Character.AI | ✅ | ❌ | | 1.9.1 |
+| Perplexity | ✅ | ❌ | Lexical RTE | 1.9.1 |
+| Gemini | ✅ | ❌ | | 1.9.0 |
+| Venice | ✅ | ❌ | | 1.9.1 |
+| Mistral | ✅ | ✅ | | 1.9.0 |
 
 ## Social Media
 
@@ -25,7 +25,7 @@
 |---------|-------------|---------|-------|---------------|
 | Twitter/X | ✅ | ❌ | Chrome: Works with offscreen document. Firefox: Limitations | 1.9.0 |
 | LinkedIn | ❌ | 🔄 | | |
-| Facebook | ✅ | 🔄 | | 1.9.1 |
+| Facebook | ✅ | ❌ | | 1.9.1 |
 | Instagram | ✅ | 🔄 | | 1.9.1 |
 | WhatsApp Web | ✅ | 🔄 | | 1.9.1 |
 | Threads | ✅ | 🔄 | | 1.9.1 |
