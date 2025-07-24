@@ -14,7 +14,7 @@
 | Claude.ai | ✅ | ❌ | Native support, fully tested. Firefox: CORS restrictions, no offscreen support | 1.8 |
 | ChatGPT | ✅ | ❌ | Firefox: CORS restrictions, no offscreen support | 1.9.0 |
 | Character.AI | ✅ | 🔄 | | 1.9.1 |
-| Perplexity | 🔄 | 🔄 | | |
+| Perplexity | ❌ | 🔄 | Speech transcribed, but text not visible | |
 | Gemini | ✅ | 🔄 | | 1.9.0 |
 | Venice | ✅ | 🔄 | | 1.9.1 |
 | Mistral | ✅ | 🔄 | | 1.9.0 |
