@@ -18,6 +18,7 @@
 | Gemini | ✅ | ❌ | | 1.9.0 |
 | Venice | ✅ | ❌ | | 1.9.1 |
 | Mistral | ✅ | ✅ | | 1.9.0 |
+| Midjourney | ✅ | 🔄 | | 1.9.1 |
 
 ## Social Media
 
