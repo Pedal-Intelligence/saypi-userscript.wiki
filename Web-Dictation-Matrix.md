@@ -25,7 +25,7 @@
 | Website | Chrome/Edge | Firefox | Notes | Since Version |
 |---------|-------------|---------|-------|---------------|
 | Twitter/X | ✅ | ❌ | Chrome: Works with offscreen document. Firefox: Limitations | 1.9.0 |
-| LinkedIn | ❌ | 🔄 | Quill | |
+| LinkedIn | ✅ | 🔄 | Quill | 1.9.2 |
 | Facebook | ✅ | ❌ | | 1.9.1 |
 | Instagram | ✅ | 🔄 | | 1.9.1 |
 | WhatsApp Web | ✅ | 🔄 | | 1.9.1 |
@@ -43,13 +43,14 @@
 
 ## Productivity
 
-| Website | Chrome/Edge | Firefox | Notes |
-|---------|-------------|---------|-------|
-| Google Docs | 🔄 | 🔄 | Complex rich text editor |
-| Notion | 🔄 | 🔄 | |
-| Airtable | 🔄 | 🔄 | |
-| Trello | 🔄 | 🔄 | |
-| Asana | 🔄 | 🔄 | |
+| Website | Chrome/Edge | Firefox | Notes | Since Version |
+|---------|-------------|---------|-------|---------------|
+| Google Docs | 🔄 | 🔄 | Complex rich text editor | |
+| Notion | 🔄 | 🔄 | | |
+| Airtable | ✅ | 🔄 | Quill | 1.9.2 |
+| Trello | 🔄 | 🔄 | | |
+| Asana | 🔄 | 🔄 | | |
+| Miro | ✅ | 🔄 | Quill | 1.9.2 |
 
 ## Development
 
