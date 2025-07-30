@@ -38,7 +38,7 @@
 |---------|-------------|---------|-------|---------------|
 | Gmail | ✅ | ✅ | Complex rich text editor | 1.9.0 |
 | Outlook | 🔄 | 🔄 | | |
-| Discord | 🔄 | 🔄 | | |
+| Discord | 🔄 | 🔄 | Slate.js | |
 | Slack | ✅ | 🔄 | | 1.9.0 |
 
 ## Productivity
